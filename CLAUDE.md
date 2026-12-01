@@ -170,6 +170,9 @@ fyregard.github.io/
   CNAME                    — Custom domain: fyregard.dev
   privacy/
     snippet-manager.html   — Privacy policy for Snippet Manager extension
+    life-mail.html         — Privacy policy and terms for Life mail, the private Google Cloud app
+                             Leo's assistant reads his Gmail through (consent screen only; not linked
+                             from index.html, noindex)
 ```
 
 ---
