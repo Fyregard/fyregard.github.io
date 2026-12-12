@@ -27,8 +27,8 @@
         <h1>Haven</h1>
         <div class="doc-meta">
           <span>Effective <strong>23 March 2026</strong></span>
-          <span>Last updated <strong>23 March 2026</strong></span>
-          <span>Version <strong>1.0</strong></span>
+          <span>Last updated <strong>13 December 2026</strong></span>
+          <span>Version <strong>1.1</strong></span>
         </div>
       </header>
 
@@ -179,9 +179,12 @@
             </thead>
             <tbody>
               <tr>
-                <td>Storage / Media access</td>
+                <td>Audio files (Android 13 and later) / Storage (Android 12 and earlier)</td>
                 <td>Required</td>
-                <td>To read audiobook files from your device.</td>
+                <td>
+                  To read the audiobook files in the folder you choose. Haven
+                  does not ask for access to your photos or videos.
+                </td>
               </tr>
               <tr>
                 <td>Foreground service (Android)</td>
@@ -189,6 +192,22 @@
                 <td>
                   To keep audio playing while the screen is off or the app is
                   in the background.
+                </td>
+              </tr>
+              <tr>
+                <td>Wake lock (Android)</td>
+                <td>Required</td>
+                <td>
+                  To stop the device from sleeping mid-playback.
+                </td>
+              </tr>
+              <tr>
+                <td>Network state (Android)</td>
+                <td>Added by the audio playback library</td>
+                <td>
+                  Lets the playback library check whether a network is
+                  available. Haven plays only files on your device and has no
+                  internet permission, so it cannot send anything anywhere.
                 </td>
               </tr>
             </tbody>
@@ -261,7 +280,7 @@
     <footer>
       <div class="wrap">
         <p>© 2026 Leo Fyregård · <a href="../index.html">Portfolio</a></p>
-        <p>Haven Privacy Policy · v1.0</p>
+        <p>Haven Privacy Policy · v1.1</p>
       </div>
     </footer>
   </body>
